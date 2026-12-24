@@ -1,0 +1,19 @@
+package:
+  name: debug
+  dependencies:
+    - functions
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - effect
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
